@@ -4206,5 +4206,53 @@ window.FOOD_RECIPES = [
         "https://vkusvill.ru/goods/vysokoproteinovyy-bezlaktoznyy-kokteyl-hyper-high-protein-so-vkusom-shokolada-0-123269/"
       ]
     ]
+  },
+  {
+    "id": "shop-15",
+    "name": "Exponenta High-Pro безлактозный 0% (клубника-земляника)",
+    "meals": [
+      "snack"
+    ],
+    "taste": "Сладкий",
+    "types": [
+      "Коктейль / напиток"
+    ],
+    "ingredients": [
+      [
+        "Exponenta High-Pro безлактозный 0% (клубника-земляника)",
+        250,
+        30,
+        0,
+        6.25
+      ]
+    ],
+    "yieldG": 250,
+    "labelKcal": 150,
+    "snackMaxG": 250,
+    "lactoseStatus": "free",
+    "min": 1,
+    "max": 1,
+    "active": "1",
+    "steps": [
+      "Готовый напиток для добора белка: 30 г белка в упаковке 250 г. Выбирать именно вариант с маркировкой «без лактозы». Содержит подсластители."
+    ],
+    "air": "Не требуется.",
+    "multi": "Не требуется.",
+    "storage": "Хранить в холодильнике согласно маркировке; не замораживать.",
+    "freeze": "Нет",
+    "sources": [
+      [
+        "Exponenta — линейка High-Pro и КБЖУ",
+        "https://exponenta.uz/products/highpro/"
+      ],
+      [
+        "Ozon — именно безлактозный вариант клубника-земляника",
+        "https://www.ozon.ru/product/napitok-kislomolochnyy-exponenta-high-pro-bezlaktoznyy-so-vkusom-klubnika-zemlyanika-250-g-1260947233/"
+      ],
+      [
+        "Пятёрочка — КБЖУ линейки, вариант черника-земляника",
+        "https://5ka.ru/product/napitok-kislomolochnyy-exponenta-high-pro-chernika--4089604/"
+      ]
+    ]
   }
 ];
