@@ -3409,7 +3409,8 @@ window.FOOD_RECIPES = [
         "https://vkusvill.ru/goods/tvorog-bezlaktoznyy-vysokobelkovyy-obezzhirennyy-123526/"
       ]
     ],
-    "lactoseStatus": "free"
+    "lactoseStatus": "free",
+    "topupAllowed": false
   },
   {
     "id": "shop-02",
@@ -4289,7 +4290,8 @@ window.FOOD_RECIPES = [
         "ВкусВилл — состав и КБЖУ",
         "https://vkusvill.ru/goods/izdelie-tselnozer-bez-muki-zhitnyy-1039/"
       ]
-    ]
+    ],
+    "topupAllowed": false
   },
   {
     "id": "batch-enchiladas",
