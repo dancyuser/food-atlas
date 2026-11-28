@@ -151,7 +151,8 @@ window.FOOD_RECIPES = [
     ],
     "meals": [
       "breakfast"
-    ]
+    ],
+    "lactoseStatus": "free"
   },
   {
     "id": "tuna",
@@ -323,7 +324,8 @@ window.FOOD_RECIPES = [
     ],
     "meals": [
       "breakfast"
-    ]
+    ],
+    "lactoseStatus": "free"
   },
   {
     "id": "oats",
@@ -391,7 +393,8 @@ window.FOOD_RECIPES = [
     ],
     "meals": [
       "breakfast"
-    ]
+    ],
+    "lactoseStatus": "free"
   },
   {
     "id": "muffins",
@@ -1637,7 +1640,8 @@ window.FOOD_RECIPES = [
         "https://www.bbcgoodfood.com/recipes/chicken-stroganoff"
       ]
     ],
-    "nutritionNote": "Расчёт по ориентировочным БЖУ ингредиентов; вода и специи не учитываются. Рецепт адаптирован."
+    "nutritionNote": "Расчёт по ориентировочным БЖУ ингредиентов; вода и специи не учитываются. Рецепт адаптирован.",
+    "lactoseStatus": "free"
   },
   {
     "id": "main-03",
@@ -2115,7 +2119,8 @@ window.FOOD_RECIPES = [
         "https://www.onceuponachef.com/recipes/souvlaki.html"
       ]
     ],
-    "nutritionNote": "Расчёт по ориентировочным БЖУ ингредиентов; вода и специи не учитываются. Рецепт адаптирован."
+    "nutritionNote": "Расчёт по ориентировочным БЖУ ингредиентов; вода и специи не учитываются. Рецепт адаптирован.",
+    "lactoseStatus": "free"
   },
   {
     "id": "main-09",
@@ -2343,7 +2348,8 @@ window.FOOD_RECIPES = [
         "https://vkusvill.ru/goods/tvorog-bezlaktoznyy-vysokobelkovyy-obezzhirennyy-123526/"
       ]
     ],
-    "freeze": "Да"
+    "freeze": "Да",
+    "lactoseStatus": "free"
   },
   {
     "id": "fit-02",
@@ -2413,7 +2419,8 @@ window.FOOD_RECIPES = [
         "https://vkusvill.ru/goods/tvorog-bezlaktoznyy-vysokobelkovyy-obezzhirennyy-123526/"
       ]
     ],
-    "freeze": "Нет"
+    "freeze": "Нет",
+    "lactoseStatus": "free"
   },
   {
     "id": "fit-03",
@@ -2486,7 +2493,8 @@ window.FOOD_RECIPES = [
         "https://vkusvill.ru/goods/tvorog-bezlaktoznyy-vysokobelkovyy-obezzhirennyy-123526/"
       ]
     ],
-    "freeze": "Да"
+    "freeze": "Да",
+    "lactoseStatus": "free"
   },
   {
     "id": "fit-04",
@@ -2763,7 +2771,8 @@ window.FOOD_RECIPES = [
         "https://vkusvill.ru/goods/tvorog-bezlaktoznyy-vysokobelkovyy-obezzhirennyy-123526/"
       ]
     ],
-    "freeze": "Нет"
+    "freeze": "Нет",
+    "lactoseStatus": "free"
   },
   {
     "id": "fit-08",
@@ -2802,7 +2811,8 @@ window.FOOD_RECIPES = [
     ],
     "freeze": "Нет",
     "snackMaxG": 200,
-    "labelKcal": 149.8
+    "labelKcal": 149.8,
+    "lactoseStatus": "free"
   },
   {
     "id": "fit-09",
@@ -2997,7 +3007,8 @@ window.FOOD_RECIPES = [
         "https://hannahmageerd.com/healthy-freezer-friendly-protein-waffles/"
       ]
     ],
-    "freeze": "Да"
+    "freeze": "Да",
+    "lactoseStatus": "free"
   },
   {
     "id": "week-02",
@@ -3062,7 +3073,8 @@ window.FOOD_RECIPES = [
         "https://vkusvill.ru/goods/yogurt-grecheskiy-bezlaktoznyy-4-75195/"
       ]
     ],
-    "freeze": "Да"
+    "freeze": "Да",
+    "lactoseStatus": "free"
   },
   {
     "id": "week-03",
@@ -3317,7 +3329,8 @@ window.FOOD_RECIPES = [
       ]
     ],
     "freeze": "Да",
-    "snackMaxG": 125
+    "snackMaxG": 125,
+    "lactoseStatus": "free"
   },
   {
     "id": "week-07",
@@ -3331,7 +3344,7 @@ window.FOOD_RECIPES = [
     ],
     "ingredients": [
       [
-        "Ehrmann Hyper карамель 1,5%",
+        "Ehrmann Hyper карамель безлактозный 1,5%",
         200,
         20,
         3,
@@ -3355,7 +3368,8 @@ window.FOOD_RECIPES = [
       ]
     ],
     "freeze": "Нет",
-    "snackMaxG": 200
+    "snackMaxG": 200,
+    "lactoseStatus": "free"
   },
   {
     "id": "shop-01",
@@ -3394,7 +3408,8 @@ window.FOOD_RECIPES = [
         "ВкусВилл — КБЖУ",
         "https://vkusvill.ru/goods/tvorog-bezlaktoznyy-vysokobelkovyy-obezzhirennyy-123526/"
       ]
-    ]
+    ],
+    "lactoseStatus": "free"
   },
   {
     "id": "shop-02",
@@ -3433,7 +3448,8 @@ window.FOOD_RECIPES = [
         "Магнит — состав и КБЖУ",
         "https://magnit.ru/product/8000141140-molvest_protein_max_mol_pit_ult_bz_s_vys_sod_bel_450g_0_5_"
       ]
-    ]
+    ],
+    "lactoseStatus": "free"
   },
   {
     "id": "shop-03",
@@ -3472,7 +3488,8 @@ window.FOOD_RECIPES = [
         "Магнит — состав и КБЖУ",
         "https://magnit.ru/product/8000144681-mozhnoko_yogurt_bezlakt_bez_sakh_3_5_180g_pl_st"
       ]
-    ]
+    ],
+    "lactoseStatus": "free"
   },
   {
     "id": "shop-04",
@@ -3511,7 +3528,8 @@ window.FOOD_RECIPES = [
         "ВкусВилл — состав и КБЖУ",
         "https://vkusvill.ru/goods/kefir-bezlaktoznyy-2-50151/"
       ]
-    ]
+    ],
+    "lactoseStatus": "free"
   },
   {
     "id": "shop-05",
@@ -4066,6 +4084,127 @@ window.FOOD_RECIPES = [
       ]
     ],
     "freeze": "Частично",
-    "unitCount": 6
+    "unitCount": 6,
+    "lactoseStatus": "free"
+  },
+  {
+    "id": "shop-12",
+    "name": "Йогурт греческий ВкусВилл 2% (с лактозой)",
+    "meals": [
+      "snack"
+    ],
+    "taste": "Несладкий",
+    "types": [
+      "Молочный продукт"
+    ],
+    "ingredients": [
+      [
+        "Йогурт греческий ВкусВилл 2% (с лактозой)",
+        120,
+        9.6,
+        2.4,
+        4.8
+      ]
+    ],
+    "yieldG": 120,
+    "labelKcal": 79.2,
+    "snackMaxG": 120,
+    "lactoseStatus": "conditional",
+    "min": 1,
+    "max": 2,
+    "active": "1",
+    "steps": [
+      "Натуральный йогурт с закваской; только при подтверждённой индивидуальной переносимости. Начинать с небольшой порции вместе с едой."
+    ],
+    "air": "Не требуется.",
+    "multi": "Не требуется.",
+    "storage": "Хранить согласно маркировке.",
+    "freeze": "Нет",
+    "sources": [
+      [
+        "ВкусВилл — состав и КБЖУ",
+        "https://vkusvill.ru/goods/yogurt-grecheskiy-2-118658/"
+      ]
+    ]
+  },
+  {
+    "id": "shop-13",
+    "name": "Teos Актив питьевой йогурт 2% (с лактозой)",
+    "meals": [
+      "snack"
+    ],
+    "taste": "Несладкий",
+    "types": [
+      "Молочный продукт"
+    ],
+    "ingredients": [
+      [
+        "Teos Актив питьевой йогурт 2% (с лактозой)",
+        260,
+        13,
+        5.2,
+        7.8
+      ]
+    ],
+    "yieldG": 260,
+    "labelKcal": 138.32,
+    "snackMaxG": 130,
+    "lactoseStatus": "conditional",
+    "min": 1,
+    "max": 2,
+    "active": "1",
+    "steps": [
+      "Без добавленного сахара; содержит молоко. Только при индивидуальной переносимости, не считать безлактозным."
+    ],
+    "air": "Не требуется.",
+    "multi": "Не требуется.",
+    "storage": "Хранить согласно маркировке.",
+    "freeze": "Нет",
+    "sources": [
+      [
+        "ВкусВилл — состав и КБЖУ",
+        "https://vkusvill.ru/goods/yogurt-pitevoy-teos-aktiv-2-260-g-75347/"
+      ]
+    ]
+  },
+  {
+    "id": "shop-14",
+    "name": "Hyper High Protein безлактозный шоколадный коктейль",
+    "meals": [
+      "snack"
+    ],
+    "taste": "Сладкий",
+    "types": [
+      "Коктейль / напиток"
+    ],
+    "ingredients": [
+      [
+        "Hyper High Protein безлактозный шоколадный коктейль",
+        250,
+        20,
+        1.25,
+        12.25
+      ]
+    ],
+    "yieldG": 250,
+    "labelKcal": 140.25,
+    "snackMaxG": 250,
+    "lactoseStatus": "free",
+    "min": 1,
+    "max": 2,
+    "active": "1",
+    "steps": [
+      "Готовый безлактозный напиток для добора белка; 20 г белка в упаковке."
+    ],
+    "air": "Не требуется.",
+    "multi": "Не требуется.",
+    "storage": "Хранить согласно маркировке.",
+    "freeze": "Нет",
+    "sources": [
+      [
+        "ВкусВилл — состав и КБЖУ",
+        "https://vkusvill.ru/goods/vysokoproteinovyy-bezlaktoznyy-kokteyl-hyper-high-protein-so-vkusom-shokolada-0-123269/"
+      ]
+    ]
   }
 ];
